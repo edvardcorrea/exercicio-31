@@ -53,3 +53,9 @@ O [art. 29 do regulamento][dec] prevê cancelamento por falta de retirada em nov
 [stn]: https://www.gov.br/tesouronacional/pt-br/gru-e-pag-tesouro/pagtesouro/sobre-o-pagtesouro
 [ag]: https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/formulario/pagar-taxa/agendamento/agendar
 [leg]: https://www.gov.br/pf/pt-br/assuntos/passaporte/legislacao
+
+## Adendo de revisão • Rastreabilidade de A1 e A2 após a primeira submissão
+
+A segunda auditoria considerou pendente a identificação de falhas da coleta. A releitura do art. 47, § 3º, da [IN da PF][in] esclarece um desvio específico no primeiro pedido adulto. Quando comprovada a impossibilidade da coleta eletrônica, admite-se excepcionalmente a coleta manual, com inclusão eletrônica posterior e eventual apresentação de foto adequada pelo requerente. O evento observável é a troca do procedimento no posto. O trabalho invisível é transferir o registro ao sistema. O equipamento e o meio alternativo compõem o suporte. Essa exceção na etapa 5 difere da impossibilidade de conferência na entrega, etapa 7, regida pelo art. 53.
+
+A norma documenta a alternativa. Não demonstra taxa de ocorrência, necessidade geral de retorno, rejeição de identidade ou duração. Por isso, o Blueprint explica a contingência de coleta dentro do atendimento, sem mudar os cinco pontos prioritários escolhidos pelo aluno. Os dados locais sobre filas e falhas continuam pendentes. As duas auditorias originais foram preservadas.

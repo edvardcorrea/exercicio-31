@@ -61,3 +61,7 @@ Leia as colunas em ordem. A **linha de interação** separa a ação do cidadão
 [stn]: https://www.gov.br/tesouronacional/pt-br/gru-e-pag-tesouro/pagtesouro/sobre-o-pagtesouro
 [ag]: https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/formulario/pagar-taxa/agendamento/agendar
 [leg]: https://www.gov.br/pf/pt-br/assuntos/passaporte/legislacao
+
+### Nota sobre a coleta no posto
+
+Na etapa 5, o art. 47, § 3º, da [IN][in] permite excepcionalmente coleta manual diante de impossibilidade comprovada de coleta eletrônica. O titular pode precisar fornecer foto. A inclusão eletrônica posterior ocorre abaixo da linha de visibilidade. Esse desvio documentado na revisão complementa a coleta e não se confunde com F4, que ocorre na entrega. Mantêm-se as cinco prioridades da rodada 4.

@@ -39,3 +39,11 @@ Não encontrei nas fontes citadas dados sobre frequência de falha do PagTesouro
 [stn]: https://www.gov.br/tesouronacional/pt-br/gru-e-pag-tesouro/pagtesouro/sobre-o-pagtesouro
 [ag]: https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/formulario/pagar-taxa/agendamento/agendar
 [leg]: https://www.gov.br/pf/pt-br/assuntos/passaporte/legislacao
+
+## Adendo após a primeira submissão • Pendência biométrica (auditoria 1, itens 2 e 6)
+
+Esta nota complementa a seção 4. O texto acima foi o que o Gemini recebeu na segunda auditoria.
+
+Há duas situações diferentes. **Na etapa de coleta**, se for comprovadamente impossível captar a biometria eletronicamente, o art. 47, § 3º, da [IN 173/2020][in] permite, em caráter excepcional, coleta manual e posterior inclusão eletrônica. Se necessário, o solicitante apresenta foto recente, colorida, de 5 × 7 cm com fundo branco. O cidadão percebe a mudança de procedimento e pode precisar providenciar a fotografia. O lançamento posterior é trabalho de bastidor. Permanecem em aberto a frequência, o tempo adicional e a necessidade de outra visita. A norma não permite concluir que toda falha exige reagendamento.
+
+**Na entrega**, a impossibilidade de conferir a biometria por falha de sistema tem outra resposta, o recibo previsto no art. 53. A alternativa da entrega não substitui a coleta inicial. Também não há base para tratar uma divergência de identidade como simples indisponibilidade técnica.

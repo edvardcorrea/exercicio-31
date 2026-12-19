@@ -34,14 +34,17 @@ A [FAQ da PF][faq] distingue a chave de busca da condição para agendar. Deixar
 flowchart TD
     P["5 · PF recebe os originais do cidadão"] -->|confere dados| V{"Há divergência cadastral?"}
     BASE["Bases eleitorais e militares"] -.->|consulta quando aplicável| V
-    V -->|Não| B["Atendente coleta biometria e informa previsão"]
+    V -->|Não| B{"Coleta eletrônica possível?"}
     V -->|Sim| F3{"F3 · Erro material esclarecido?"}
     F3 -->|Sim, atendimento prossegue| B
     F3 -->|Não, se houver exigência| E["Cidadão apresenta documentação complementar"]
     E -->|nova conferência| V
-    B -->|pedido segue para produção| C["Casa da Moeda personaliza a caderneta"]
+    B -->|Impossibilidade comprovada| MAN["Coleta manual excepcional e posterior inclusão eletrônica"]
+    MAN -->|registro incorporado| PRE["Posto informa previsão de entrega"]
+    B -->|Sim, coleta foto e digitais| PRE
+    PRE -->|pedido segue para produção| C["Casa da Moeda personaliza a caderneta"]
     C -.->|produção nos bastidores| A["6 · Cidadão consulta andamento na PF"]
-    B -->|orientação de consulta| A
+    PRE -->|orientação de consulta| A
     A -->|lê situação| L{"Liberado para retirada?"}
     L -->|Ainda não| A
     L -->|Sim| R{"7 · Titular comparece a tempo ao mesmo posto?"}
